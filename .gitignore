@@ -1,0 +1,29 @@
+__pycache__/
+*.pyc
+models/*.pkl
+results/*.csv
+results/*.txt
+dataset/Merged01.csv
+.venv/
+venv/
+
+# Virtual environment
+.venv/
+.venv312/
+venv/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Model files
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# Dataset
+data/
+dataset/

@@ -1,0 +1,3 @@
+# Optional dependencies for src/train_bilstm_attention.py.
+# Use a Python version supported by TensorFlow if your current Python has no wheel.
+tensorflow
